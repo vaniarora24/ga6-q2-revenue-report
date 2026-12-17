@@ -1,0 +1,30 @@
+GA6 Q2 — REVENUE DATA EXTRACTION
+================================
+
+Assignment ID: 5ed71591d360154f9242b46e
+
+Instructions:
+1. Open the official GA6 Q2 Revenue Observatory chart using the student's authenticated session.
+2. Select Week 1 and inspect D01 to D06.
+3. Select Week 2 and inspect D07 to D12.
+4. Click each date or bar to reveal its exact USD value.
+5. Record the displayed whole-dollar amount. Never estimate from chart axes.
+6. Do not publish signed URLs, tokens, cookies, student emails, or credentials.
+7. If the chart is unavailable, stop rather than inventing missing values.
+
+Recorded values:
+D01 = 33511
+D02 = 48207
+D03 = 68972
+D04 = 14063
+D05 = 10382
+D06 = 58516
+D07 = 50003
+D08 = 83051
+D09 = 75891
+D10 = 57231
+D11 = 49875
+D12 = 20648
+
+Output:
+Create report.json with assignment ID and all twelve integer values.
